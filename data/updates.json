@@ -2,13 +2,13 @@
   "count": 20,
   "updates": [
     {
-      "id": 1,
+      "id": 3,
       "jurisdiction": "Central",
       "update_type": "Notification",
       "topic": "EPF / EPFO",
       "title": "Notification regarding Pattern of Investment for Unexempted Establishments under EPFO.",
       "description": "New Gazette, Impacted Rule : Sub-paragraph (1) of paragraph 35 of the Employees&#39; Provident Funds Scheme, 2026, New Gazette, , Applicable Section/Rule : Para 35(1) EPF, 2026, Date of Applicability : 20/11/2026, Impact : Actionable",
-      "publication_date": "2026-11-28",
+      "publication_date": "2026-11-30",
       "effective_date": "2026-11-20",
       "source": "eGazette",
       "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
@@ -28,7 +28,7 @@
       "document_url": "https://egazette.gov.in/WriteReadData/2026/278160.pdf"
     },
     {
-      "id": 2,
+      "id": 1,
       "jurisdiction": "Central",
       "update_type": "Notification",
       "topic": "Social Security",
@@ -41,7 +41,7 @@
       "document_url": "https://egazette.gov.in/WriteReadData/2026/278112.pdf"
     },
     {
-      "id": 3,
+      "id": 2,
       "jurisdiction": "Central",
       "update_type": "Notification",
       "topic": "Social Security",
