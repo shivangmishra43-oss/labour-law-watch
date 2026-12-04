@@ -1,6 +1,19 @@
 {
-  "count": 15,
+  "count": 16,
   "updates": [
+    {
+      "id": 1,
+      "jurisdiction": "Central",
+      "update_type": "Scheme",
+      "topic": "Social Security",
+      "title": "Chief Labour Commissioner",
+      "description": "Central) Facilitation, Compliance and Inspection Scheme 2026 (New Gazette, Impacted Rule : Code on Wages, 2019, Code on Social Security, 2020 and OSH &amp; WC Code, 2020, New Gazette, , Applicable Section/Rule : Part II, Section 3, Sub-section i, Date of Applicability : 02/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-03",
+      "effective_date": "2026-12-02",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278398.pdf"
+    },
     {
       "id": 21,
       "jurisdiction": "Karnataka",
