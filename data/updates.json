@@ -1,32 +1,6 @@
 {
-  "count": 17,
+  "count": 15,
   "updates": [
-    {
-      "id": 1,
-      "jurisdiction": "Central",
-      "update_type": "Other",
-      "topic": "ESI",
-      "title": "Constitution of ESI Corporation under Code on Social Security, 2020.",
-      "description": "New Gazette, Impacted Rule : Section 5, New Gazette, , Applicable Section/Rule : Section 5, Date of Applicability : 04/12/2026, Impact : Actionable",
-      "publication_date": "2026-12-05",
-      "effective_date": "2026-12-04",
-      "source": "eGazette",
-      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
-      "document_url": "https://egazette.gov.in/WriteReadData/2026/278487.pdf"
-    },
-    {
-      "id": 2,
-      "jurisdiction": "Central",
-      "update_type": "Scheme",
-      "topic": "Social Security",
-      "title": "Chief Labour Commissioner",
-      "description": "Central) Facilitation, Compliance and Inspection Scheme 2026 (New Gazette, Impacted Rule : Code on Wages, 2019, Code on Social Security, 2020 and OSH &amp; WC Code, 2020, New Gazette, , Applicable Section/Rule : Part II, Section 3, Sub-section i, Date of Applicability : 02/12/2026, Impact : Actionable",
-      "publication_date": "2026-12-03",
-      "effective_date": "2026-12-02",
-      "source": "eGazette",
-      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
-      "document_url": "https://egazette.gov.in/WriteReadData/2026/278398.pdf"
-    },
     {
       "id": 21,
       "jurisdiction": "Karnataka",
