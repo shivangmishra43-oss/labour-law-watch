@@ -1,6 +1,71 @@
 {
-  "count": 15,
+  "count": 20,
   "updates": [
+    {
+      "id": 1,
+      "jurisdiction": "Central",
+      "update_type": "Draft",
+      "topic": "EPF / EPFO",
+      "title": "Draft Facilitation, Compliance and Inspection Scheme",
+      "description": "FCI Scheme), 2026 of EPFO and ESIC (New Gazette, Impacted Rule : Code on Social Security, 2020, New Gazette, , Applicable Section/Rule : Section 122(2), Date of Applicability : 04/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-09",
+      "effective_date": "2026-12-04",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278554.pdf"
+    },
+    {
+      "id": 3,
+      "jurisdiction": "Central",
+      "update_type": "Notification",
+      "topic": "Occupational Safety & Health",
+      "title": "Gazette Notification regarding Directorate General Occupational Safety and Health Facilitation, Compliance and Inspection Scheme, 2026",
+      "description": "New Gazette, Impacted Rule : Sub Section 3 of Section 34 of OSH and WC Code 2020, New Gazette, , Applicable Section/Rule : Sub Section 3 of Section 34 of OSH and WC Code 2020, Date of Applicability : 03/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-09",
+      "effective_date": "2026-12-03",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278568.pdf"
+    },
+    {
+      "id": 4,
+      "jurisdiction": "Central",
+      "update_type": "Notification",
+      "topic": "General Labour Law",
+      "title": "Gazette Notification regarding Directorate General of Mines Safety Facilitation, Compliance and Inspection Scheme, 2026",
+      "description": "New Gazette, Impacted Rule : Sub Section 3 of Section 34 of OSH and WC Code 2020, New Gazette, , Applicable Section/Rule : Sub Section 3 of Section 34 of OSH and WC Code 2020, Date of Applicability : 03/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-09",
+      "effective_date": "2026-12-03",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278566.pdf"
+    },
+    {
+      "id": 2,
+      "jurisdiction": "Central",
+      "update_type": "Other",
+      "topic": "ESI",
+      "title": "Constitution of ESI Corporation under Code on Social Security, 2020.",
+      "description": "New Gazette, Impacted Rule : Section 5, New Gazette, , Applicable Section/Rule : Section 5, Date of Applicability : 04/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-05",
+      "effective_date": "2026-12-04",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278487.pdf"
+    },
+    {
+      "id": 5,
+      "jurisdiction": "Central",
+      "update_type": "Scheme",
+      "topic": "Social Security",
+      "title": "Chief Labour Commissioner",
+      "description": "Central) Facilitation, Compliance and Inspection Scheme 2026 (New Gazette, Impacted Rule : Code on Wages, 2019, Code on Social Security, 2020 and OSH &amp; WC Code, 2020, New Gazette, , Applicable Section/Rule : Part II, Section 3, Sub-section i, Date of Applicability : 02/12/2026, Impact : Actionable",
+      "publication_date": "2026-12-03",
+      "effective_date": "2026-12-02",
+      "source": "eGazette",
+      "source_url": "https://egazette.gov.in/SearchMinistry.aspx",
+      "document_url": "https://egazette.gov.in/WriteReadData/2026/278398.pdf"
+    },
     {
       "id": 21,
       "jurisdiction": "Karnataka",
